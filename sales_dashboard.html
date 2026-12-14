@@ -408,7 +408,7 @@
 <div class="top-header">
   <div class="top-left">
     <h1 class="top-title">📊 매출</h1>
-    <p class="top-sub">국내자사몰 + 해외자사몰 통합 데이터 · 최근 업데이트 2026-12-06</p>
+    <p class="top-sub">국내자사몰 + 해외자사몰 통합 데이터 · 최근 업데이트 2026-12-13</p>
   </div>
   <div class="top-nav">
     <span class="top-btn active">📊 매출</span>
@@ -437,9 +437,9 @@
 <div class="filter-bar">
   <span class="filter-label">기간 설정</span>
   <div class="date-group">
-    <input type="date" class="date-input" id="startDate" value="2025-01-01" max="2026-12-06">
+    <input type="date" class="date-input" id="startDate" value="2025-01-01" max="2026-12-13">
     <span class="date-sep">~</span>
-    <input type="date" class="date-input" id="endDate" value="2026-12-06" max="2026-12-06">
+    <input type="date" class="date-input" id="endDate" value="2026-12-13" max="2026-12-13">
   </div>
   <div class="quick-btns">
     <button class="quick-btn active" onclick="setQuick('all',this)" title="전체 기간 (2025-01-01 ~ 최신)">전체</button>
@@ -1356,7 +1356,14 @@ const DOMESTIC = [
   { date: '2026-12-03', orders: 22, revenue: 4789875 },
   { date: '2026-12-04', orders: 14, revenue: 1341463 },
   { date: '2026-12-05', orders: 15, revenue: 1324264 },
-  { date: '2026-12-06', orders: 21, revenue: 2431962 },];
+  { date: '2026-12-06', orders: 21, revenue: 2431962 },
+  { date: '2026-12-07', orders: 14, revenue: 1667118 },
+  { date: '2026-12-08', orders: 18, revenue: 2267765 },
+  { date: '2026-12-09', orders: 12, revenue: 1069780 },
+  { date: '2026-12-10', orders: 24, revenue: 2968141 },
+  { date: '2026-12-11', orders: 9, revenue: 1334590 },
+  { date: '2026-12-12', orders: 12, revenue: 1304171 },
+  { date: '2026-12-13', orders: 16, revenue: 1577155 },];
 
 const OVERSEAS = [
 
@@ -2006,7 +2013,14 @@ const OVERSEAS = [
   { date: '2026-12-03', orders: 37, revenue_usd: 6026.65, revenue_krw: 8075711 },
   { date: '2026-12-04', orders: 40, revenue_usd: 5763.95, revenue_krw: 7723693 },
   { date: '2026-12-05', orders: 28, revenue_usd: 4108.99, revenue_krw: 5506047 },
-  { date: '2026-12-06', orders: 34, revenue_usd: 4840.1, revenue_krw: 6485734 },];
+  { date: '2026-12-06', orders: 34, revenue_usd: 4840.1, revenue_krw: 6485734 },
+  { date: '2026-12-07', orders: 33, revenue_usd: 5298.35, revenue_krw: 7099789 },
+  { date: '2026-12-08', orders: 32, revenue_usd: 4642.2, revenue_krw: 6220548 },
+  { date: '2026-12-09', orders: 31, revenue_usd: 4501.78, revenue_krw: 6032385 },
+  { date: '2026-12-10', orders: 38, revenue_usd: 5544.7, revenue_krw: 7429898 },
+  { date: '2026-12-11', orders: 31, revenue_usd: 5524.52, revenue_krw: 7402857 },
+  { date: '2026-12-12', orders: 41, revenue_usd: 6372.99, revenue_krw: 8539807 },
+  { date: '2026-12-13', orders: 26, revenue_usd: 4035.15, revenue_krw: 5407101 },];
 
 let lineChart = null;
 let donutChart = null;
